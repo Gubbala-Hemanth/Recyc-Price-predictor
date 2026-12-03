@@ -1,0 +1,232 @@
+observation_date,material,location,currency,unit,price,source_url,source_type,source_file
+2026-09-06,Paper,Delhi NCR,INR,kg,14.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Aluminium,Delhi NCR,INR,kg,162.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Books,Delhi NCR,INR,kg,13.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Brass,Delhi NCR,INR,kg,431.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Cardboard,Delhi NCR,INR,kg,9.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Copper,Delhi NCR,INR,kg,644.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Iron,Delhi NCR,INR,kg,33.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Magazine,Delhi NCR,INR,kg,13.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Newspaper,Delhi NCR,INR,kg,14.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Plastic,Delhi NCR,INR,kg,15.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2026-09-06,Stainless Steel,Delhi NCR,INR,kg,141.0,https://www.sscrap.com/scrap-price-index/,verified Delhi NCR pickup rate,sscrap-genuine-price-history.csv
+2014-01-01,Paper and cardboard,EU27,EUR,tonne,128.72,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2014-01-01,Plastic,EU27,EUR,tonne,350.01,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2014-01-01,Glass,EU27,EUR,tonne,54.7,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2015-01-01,Paper and cardboard,EU27,EUR,tonne,135.71,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2015-01-01,Plastic,EU27,EUR,tonne,329.72,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2015-01-01,Glass,EU27,EUR,tonne,64.28,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2016-01-01,Paper and cardboard,EU27,EUR,tonne,143.23,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2016-01-01,Plastic,EU27,EUR,tonne,297.67,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2016-01-01,Glass,EU27,EUR,tonne,67.44,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2017-01-01,Paper and cardboard,EU27,EUR,tonne,159.1,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2017-01-01,Plastic,EU27,EUR,tonne,301.19,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2017-01-01,Glass,EU27,EUR,tonne,67.08,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2018-01-01,Paper and cardboard,EU27,EUR,tonne,137.32,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2018-01-01,Plastic,EU27,EUR,tonne,297.59,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2018-01-01,Glass,EU27,EUR,tonne,73.69,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2019-01-01,Paper and cardboard,EU27,EUR,tonne,118.71,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2019-01-01,Plastic,EU27,EUR,tonne,290.62,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2019-01-01,Glass,EU27,EUR,tonne,71.1,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2020-01-01,Paper and cardboard,EU27,EUR,tonne,104.64,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2020-01-01,Plastic,EU27,EUR,tonne,246.59,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2020-01-01,Glass,EU27,EUR,tonne,62.93,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2021-01-01,Paper and cardboard,EU27,EUR,tonne,184.64,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2021-01-01,Plastic,EU27,EUR,tonne,326.78,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2021-01-01,Glass,EU27,EUR,tonne,64.78,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2022-01-01,Paper and cardboard,EU27,EUR,tonne,208.05,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2022-01-01,Plastic,EU27,EUR,tonne,471.79,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2022-01-01,Glass,EU27,EUR,tonne,68.3,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2023-01-01,Paper and cardboard,EU27,EUR,tonne,132.45,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2023-01-01,Plastic,EU27,EUR,tonne,333.07,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2023-01-01,Glass,EU27,EUR,tonne,92.17,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2024-01-01,Paper and cardboard,EU27,EUR,tonne,156.35,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2024-01-01,Plastic,EU27,EUR,tonne,320.76,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2024-01-01,Glass,EU27,EUR,tonne,95.42,https://ec.europa.eu/eurostat/databrowser/view/cei_srm040/default/table,Eurostat secondary material price indicator,Secondary_Material_price_indicators_tables_2025_22-04-2025.xlsx
+2026-04-10,신문지,수도권,KRW,kg,149.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,신문지,충북,KRW,kg,111.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,신문지,충남,KRW,kg,104.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,신문지,전북,KRW,kg,124.2,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,신문지,전남,KRW,kg,122.1,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,신문지,경북,KRW,kg,124.2,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,신문지,경남,KRW,kg,116.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,골판지,수도권,KRW,kg,89.9,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,골판지,강원,KRW,kg,82.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,골판지,충북,KRW,kg,86.1,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,골판지,충남,KRW,kg,70.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,골판지,전북,KRW,kg,78.2,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,골판지,전남,KRW,kg,76.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,골판지,경북,KRW,kg,92.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,골판지,경남,KRW,kg,74.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PE(잡색),수도권,KRW,kg,406.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PE(잡색),충북,KRW,kg,426.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PE(잡색),충남,KRW,kg,402.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PE(잡색),전남,KRW,kg,415.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PE(잡색),경북,KRW,kg,429.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PE(잡색),경남,KRW,kg,420.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PP(잡색),수도권,KRW,kg,320.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PP(잡색),충북,KRW,kg,321.2,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PP(잡색),충남,KRW,kg,327.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PP(잡색),전남,KRW,kg,308.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PP(잡색),경북,KRW,kg,341.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PP(잡색),경남,KRW,kg,333.6,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PET(잡색),수도권,KRW,kg,476.9,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PET(잡색),강원,KRW,kg,451.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PET(잡색),충북,KRW,kg,488.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PET(잡색),충남,KRW,kg,485.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PET(잡색),전북,KRW,kg,390.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PET(잡색),전남,KRW,kg,473.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,압축-PET(잡색),경남,KRW,kg,487.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PE(잡색),수도권,KRW,kg,635.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PE(잡색),강원,KRW,kg,641.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PE(잡색),충북,KRW,kg,632.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PE(잡색),충남,KRW,kg,627.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PE(잡색),전북,KRW,kg,605.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PE(잡색),전남,KRW,kg,642.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PE(잡색),경북,KRW,kg,597.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PE(잡색),경남,KRW,kg,588.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PP(잡색),수도권,KRW,kg,488.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PP(잡색),강원,KRW,kg,453.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PP(잡색),충북,KRW,kg,492.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PP(잡색),충남,KRW,kg,473.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PP(잡색),전북,KRW,kg,450.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PP(잡색),전남,KRW,kg,470.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PP(잡색),경북,KRW,kg,498.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PP(잡색),경남,KRW,kg,494.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PVC(잡색),수도권,KRW,kg,636.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PVC(잡색),충북,KRW,kg,593.1,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PVC(잡색),경남,KRW,kg,485.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PET(무색),수도권,KRW,kg,1112.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PET(무색),경북,KRW,kg,981.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PET(유색),수도권,KRW,kg,473.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PET(유색),경북,KRW,kg,474.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PET(복합),수도권,KRW,kg,379.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,플레이크-PET(복합),경북,KRW,kg,428.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PE(잡색),수도권,KRW,kg,895.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PE(잡색),강원,KRW,kg,1111.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PE(잡색),충남,KRW,kg,1004.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PE(잡색),경남,KRW,kg,814.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PP(잡색),수도권,KRW,kg,759.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PP(잡색),충남,KRW,kg,743.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PP(잡색),전남,KRW,kg,715.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PP(잡색),경북,KRW,kg,688.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛-PP(잡색),경남,KRW,kg,664.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,잉고트-EPS,수도권,KRW,kg,470.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,잉고트-EPS,강원,KRW,kg,503.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,잉고트-EPS,충북,KRW,kg,517.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,잉고트-EPS,충남,KRW,kg,517.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,잉고트-EPS,전남,KRW,kg,467.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,잉고트-EPS,경북,KRW,kg,616.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,잉고트-EPS,경남,KRW,kg,527.9,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,펠렛_EPS,수도권,KRW,kg,805.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,컬렛-백색,수도권,KRW,kg,140.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,컬렛-갈색,수도권,KRW,kg,97.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,컬렛-청·녹색,수도권,KRW,kg,48.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철스크랩,강원,KRW,kg,319.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철스크랩,충북,KRW,kg,301.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철스크랩,충남,KRW,kg,360.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철스크랩,전남,KRW,kg,337.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철스크랩,경남,KRW,kg,349.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철캔,수도권,KRW,kg,340.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철캔,충남,KRW,kg,344.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철캔,전남,KRW,kg,377.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철캔,경북,KRW,kg,371.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,철캔,경남,KRW,kg,365.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,알루미늄캔,수도권,KRW,kg,3415.8,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,알루미늄캔,강원,KRW,kg,2970.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,알루미늄캔,충북,KRW,kg,3556.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,알루미늄캔,충남,KRW,kg,3353.4,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,알루미늄캔,전북,KRW,kg,3641.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,알루미늄캔,전남,KRW,kg,3600.7,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,알루미늄캔,경북,KRW,kg,3574.5,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,알루미늄캔,경남,KRW,kg,3534.0,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,고무분말,경북,KRW,kg,289.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+2026-04-10,고무분말,경남,KRW,kg,279.3,https://www.data.go.kr/data/3076421/fileData.do,Korea Environment Corporation recyclable-resource price survey,keco_recyclable_prices.csv
+1934-01-01,Steel,United States,USD,tonne,10.7,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1935-01-01,Steel,United States,USD,tonne,11.5,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1936-01-01,Steel,United States,USD,tonne,14.5,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1937-01-01,Steel,United States,USD,tonne,17.6,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1938-01-01,Steel,United States,USD,tonne,13.2,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1939-01-01,Steel,United States,USD,tonne,16.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1940-01-01,Steel,United States,USD,tonne,18.2,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1941-01-01,Steel,United States,USD,tonne,19.1,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1942-01-01,Steel,United States,USD,tonne,18.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1943-01-01,Steel,United States,USD,tonne,18.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1944-01-01,Steel,United States,USD,tonne,18.3,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1945-01-01,Steel,United States,USD,tonne,18.8,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1946-01-01,Steel,United States,USD,tonne,19.8,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1947-01-01,Steel,United States,USD,tonne,35.1,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1948-01-01,Steel,United States,USD,tonne,40.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1949-01-01,Steel,United States,USD,tonne,27.1,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1950-01-01,Steel,United States,USD,tonne,34.8,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1951-01-01,Steel,United States,USD,tonne,42.5,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1952-01-01,Steel,United States,USD,tonne,41.2,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1953-01-01,Steel,United States,USD,tonne,39.3,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1954-01-01,Steel,United States,USD,tonne,28.3,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1955-01-01,Steel,United States,USD,tonne,39.1,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1956-01-01,Steel,United States,USD,tonne,52.6,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1957-01-01,Steel,United States,USD,tonne,46.4,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1958-01-01,Steel,United States,USD,tonne,37.2,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1959-01-01,Steel,United States,USD,tonne,37.1,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1960-01-01,Steel,United States,USD,tonne,32.7,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1961-01-01,Steel,United States,USD,tonne,35.8,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1962-01-01,Steel,United States,USD,tonne,27.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1963-01-01,Steel,United States,USD,tonne,26.5,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1964-01-01,Steel,United States,USD,tonne,35.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1965-01-01,Steel,United States,USD,tonne,33.7,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1966-01-01,Steel,United States,USD,tonne,30.2,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1967-01-01,Steel,United States,USD,tonne,27.2,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1968-01-01,Steel,United States,USD,tonne,25.5,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1969-01-01,Steel,United States,USD,tonne,30.1,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1970-01-01,Steel,United States,USD,tonne,44.2,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1971-01-01,Steel,United States,USD,tonne,33.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1972-01-01,Steel,United States,USD,tonne,36.1,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1973-01-01,Steel,United States,USD,tonne,56.8,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1974-01-01,Steel,United States,USD,tonne,106.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1975-01-01,Steel,United States,USD,tonne,71.4,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1976-01-01,Steel,United States,USD,tonne,76.7,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1977-01-01,Steel,United States,USD,tonne,63.1,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1978-01-01,Steel,United States,USD,tonne,75.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1979-01-01,Steel,United States,USD,tonne,97.4,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1980-01-01,Steel,United States,USD,tonne,91.4,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1981-01-01,Steel,United States,USD,tonne,91.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1982-01-01,Steel,United States,USD,tonne,62.7,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1983-01-01,Steel,United States,USD,tonne,71.8,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1984-01-01,Steel,United States,USD,tonne,86.5,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1985-01-01,Steel,United States,USD,tonne,68.9,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1986-01-01,Steel,United States,USD,tonne,73.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1987-01-01,Steel,United States,USD,tonne,84.4,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1988-01-01,Steel,United States,USD,tonne,107.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1989-01-01,Steel,United States,USD,tonne,106.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1990-01-01,Steel,United States,USD,tonne,106.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1991-01-01,Steel,United States,USD,tonne,91.8,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1992-01-01,Steel,United States,USD,tonne,84.7,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1993-01-01,Steel,United States,USD,tonne,112.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1994-01-01,Steel,United States,USD,tonne,127.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1995-01-01,Steel,United States,USD,tonne,135.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1996-01-01,Steel,United States,USD,tonne,131.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1997-01-01,Steel,United States,USD,tonne,131.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1998-01-01,Steel,United States,USD,tonne,108.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+1999-01-01,Steel,United States,USD,tonne,94.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2000-01-01,Steel,United States,USD,tonne,96.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2001-01-01,Steel,United States,USD,tonne,75.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2002-01-01,Steel,United States,USD,tonne,92.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2003-01-01,Steel,United States,USD,tonne,121.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2004-01-01,Steel,United States,USD,tonne,210.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2005-01-01,Steel,United States,USD,tonne,192.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2006-01-01,Steel,United States,USD,tonne,219.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2007-01-01,Steel,United States,USD,tonne,250.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2008-01-01,Steel,United States,USD,tonne,351.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2009-01-01,Steel,United States,USD,tonne,204.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2010-01-01,Steel,United States,USD,tonne,326.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2011-01-01,Steel,United States,USD,tonne,411.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2012-01-01,Steel,United States,USD,tonne,367.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2013-01-01,Steel,United States,USD,tonne,365.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2014-01-01,Steel,United States,USD,tonne,351.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2015-01-01,Steel,United States,USD,tonne,213.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2016-01-01,Steel,United States,USD,tonne,196.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2017-01-01,Steel,United States,USD,tonne,266.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2018-01-01,Steel,United States,USD,tonne,323.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2019-01-01,Steel,United States,USD,tonne,249.22,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2020-01-01,Steel,United States,USD,tonne,228.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx
+2021-01-01,Steel,United States,USD,tonne,228.0,https://www.usgs.gov/media/files/iron-and-steel-scrap-historical-statistics-data-series-140,USGS iron and steel scrap unit value,usgs_iron_steel_scrap_2021.xlsx

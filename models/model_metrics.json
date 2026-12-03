@@ -1,0 +1,110 @@
+{
+  "dataset": {
+    "rows": 11,
+    "train_rows": 7,
+    "validation_rows": 2,
+    "test_rows": 2,
+    "duplicates": 0,
+    "missing_values": 0
+  },
+  "feature_selection": {
+    "retained": [
+      "material",
+      "location",
+      "currency",
+      "unit",
+      "year",
+      "month",
+      "day_of_week"
+    ],
+    "removed": [
+      "source_url",
+      "source_type",
+      "source_file",
+      "previous_verified_rate"
+    ],
+    "reason": "provenance and identifier fields are not prediction inputs"
+  },
+  "models": {
+    "baseline_dummy": {
+      "MAE": 314.5,
+      "MSE": 153232.54081632654,
+      "RMSE": 391.44928255947355,
+      "R2": -0.5492079012673261
+    },
+    "linear_regression": {
+      "MAE": 314.5,
+      "MSE": 153232.54081632654,
+      "RMSE": 391.44928255947355,
+      "R2": -0.5492079012673261
+    },
+    "decision_tree": {
+      "MAE": 316.5,
+      "MSE": 199082.5,
+      "RMSE": 446.18662014901344,
+      "R2": -1.0127590416564511
+    },
+    "random_forest": {
+      "MAE": 315.53999999999996,
+      "MSE": 198475.74159999998,
+      "RMSE": 445.5061633692625,
+      "R2": -1.0066246076619962
+    },
+    "gradient_boosting": {
+      "MAE": 316.0996323598688,
+      "MSE": 198829.2275780442,
+      "RMSE": 445.9027108888711,
+      "R2": -1.0101984129859565
+    },
+    "adaboost": {
+      "MAE": 316.0,
+      "MSE": 198766.25,
+      "RMSE": 445.83208722567286,
+      "R2": -1.009561698610609
+    },
+    "voting_ensemble": {
+      "MAE": 315.54654411995625,
+      "MSE": 198479.87150604752,
+      "RMSE": 445.5107984168818,
+      "R2": -1.0066663617375098
+    }
+  },
+  "tuning": {
+    "method": "GridSearchCV",
+    "best_params": {
+      "model__max_depth": 3,
+      "model__min_samples_leaf": 1,
+      "model__n_estimators": 100
+    },
+    "best_cv_rmse": 94.90378674448239,
+    "validation_metrics": {
+      "MAE": 314.5866666666667,
+      "MSE": 197875.02084444446,
+      "RMSE": 444.8314521753655,
+      "R2": -1.0005512153133216
+    }
+  },
+  "ensemble_members": [
+    "random_forest",
+    "gradient_boosting",
+    "adaboost"
+  ],
+  "diversity": {
+    "member_prediction_correlation": null,
+    "mean_pairwise_disagreement": 0.32963235986875006,
+    "note": "Correlation is omitted because the validation partition has only two rows."
+  },
+  "untouched_test_metrics": {
+    "MAE": 63.5,
+    "MSE": 7949.340844444446,
+    "RMSE": 89.1590760632054,
+    "R2": -0.9714404723031671
+  },
+  "final_model": "tuned_random_forest",
+  "interpretation": "Negative or unstable R2 values are possible because the supplied SScrap snapshot has 11 records and one effective date.",
+  "cross_validation": {
+    "folds": 5,
+    "rmse_mean": 172.15317534167008,
+    "rmse_std": 129.1994630250373
+  }
+}

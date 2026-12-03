@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360">
+  <style>text{font-family:Arial,sans-serif;fill:#17352c}.box{fill:#e8f3eb;stroke:#167c59;stroke-width:2}.arrow{stroke:#167c59;stroke-width:3;marker-end:url(#arrow)}</style>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#167c59"/></marker></defs>
+  <rect class="box" x="20" y="120" width="170" height="90" rx="12"/><text x="105" y="155" text-anchor="middle" font-size="18">Public datasets</text><text x="105" y="180" text-anchor="middle" font-size="13">SScrap · Eurostat</text>
+  <line class="arrow" x1="190" y1="165" x2="250" y2="165"/>
+  <rect class="box" x="250" y="120" width="180" height="90" rx="12"/><text x="340" y="155" text-anchor="middle" font-size="18">Data preparation</text><text x="340" y="180" text-anchor="middle" font-size="13">clean · document · split</text>
+  <line class="arrow" x1="430" y1="165" x2="490" y2="165"/>
+  <rect class="box" x="490" y="120" width="180" height="90" rx="12"/><text x="580" y="155" text-anchor="middle" font-size="18">ML pipeline</text><text x="580" y="180" text-anchor="middle" font-size="13">models · tuning · explain</text>
+  <line class="arrow" x1="670" y1="165" x2="730" y2="165"/>
+  <rect class="box" x="730" y="120" width="150" height="90" rx="12"/><text x="805" y="155" text-anchor="middle" font-size="18">FastAPI</text><text x="805" y="180" text-anchor="middle" font-size="13">/health · /predict</text>
+  <line class="arrow" x1="880" y1="165" x2="940" y2="165"/>
+  <rect class="box" x="940" y="120" width="140" height="90" rx="12"/><text x="1010" y="155" text-anchor="middle" font-size="18">React UI</text><text x="1010" y="180" text-anchor="middle" font-size="13">input · results</text>
+  <text x="550" y="285" text-anchor="middle" font-size="16">model_pipeline.joblib is loaded once by the backend and reused for inference</text>
+</svg>
